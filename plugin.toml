@@ -1,0 +1,26 @@
+name = "JavaScript Lint"
+version = "1.0.0"
+description = "Run ESLint on JavaScript and TypeScript files"
+
+[permissions]
+execute = ["eslint"]
+
+[[menu_items]]
+label = "Run Lint"
+action = "lint"
+shortcut = "Ctrl+Shift+J"
+
+[config]
+[[config.params]]
+key = "lint_on_save"
+label = "Lint on Save"
+type = "boolean"
+default = "true"
+
+[[config.params]]
+key = "eslint_args"
+label = "Extra ESLint Arguments"
+type = "string"
+default = ""
+placeholder = "--rule 'no-console: warn'"
+validate = "cli_args"
